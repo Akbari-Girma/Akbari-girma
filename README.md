@@ -19,6 +19,9 @@
 
 I enjoy building software across different layers: Android interfaces, Python network services, Java desktop applications, and C++ data structures. My projects show how I approach real problems through iterative implementation, debugging, testing, and clear documentation.
 
+**Developer level:** Software Developer  
+**Project role:** Contributor
+
 ## 🚀 Featured Projects
 
 <table>
@@ -77,6 +80,25 @@ I enjoy building software across different layers: Android interfaces, Python ne
         <li>Input validation and unique-ID checking</li>
       </ul>
       <code>C++</code> <code>Data Structures</code> <code>Algorithms</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/eyuele/theimpostergame">The Imposter Game</a></h3>
+      Collaborative game project where I contributed backend features and game mechanics.
+      <br/><br/>
+      <b>Role:</b> Contributor<br/>
+      <b>Developer level:</b> Software Developer
+      <br/><br/>
+      <b>Contributions</b>
+      <ul>
+        <li>Added the game word picker</li>
+        <li>Added the GET <code>/api/stats</code> endpoint</li>
+        <li>Implemented rank calculation</li>
+        <li>Updated the stats endpoint to read titles from <code>player_titles</code></li>
+        <li>Verified through 4 authored or merged commits</li>
+      </ul>
+      <code>Backend</code> <code>Game Logic</code> <code>Stats API</code>
     </td>
   </tr>
 </table>
