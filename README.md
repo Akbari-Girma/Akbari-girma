@@ -98,7 +98,7 @@ I enjoy building software across different layers: Android interfaces, Python ne
         <li>Updated the stats endpoint to read titles from <code>player_titles</code></li>
         <li>Verified through 4 authored or merged commits</li>
       </ul>
-      <code>Backend</code> <code>Game Logic</code> <code>Stats API</code>
+      <b>My contribution stack:</b> <code>Rust</code> <code>Axum</code> <code>Tokio</code> <code>Serde/JSON</code> <code>rand</code> <code>SQLx</code> <code>PostgreSQL</code>
     </td>
   </tr>
 </table>
