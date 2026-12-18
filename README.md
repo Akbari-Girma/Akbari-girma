@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://github.com/Akbari-Girma?tab=repositories"><img src="https://img.shields.io/badge/Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" /></a>
-  <a href="mailto:"><img src="https://img.shields.io/badge/Get_in_Touch-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch" /></a>
+  <a href="https://github.com/Akbari-Girma"><img src="https://img.shields.io/badge/Get_in_Touch-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch" /></a>
 </p>
 
 ## 🚀 Featured Projects
