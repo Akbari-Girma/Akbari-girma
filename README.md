@@ -1,14 +1,23 @@
-<h1 align="center">Hi, I'm Girma Akbari 👋</h1>
+<h1 align="center">Girma Akbari 👋</h1>
 
 <p align="center">
-  <strong>Software developer building practical desktop and mobile applications.</strong><br/>
-  I enjoy turning low-level fundamentals into useful, polished tools.
+  <strong>Software developer building desktop, mobile, and systems-focused applications.</strong>
+  <br/>
+  I turn classroom foundations and low-level debugging experience into practical, working software.
 </p>
 
 <p align="center">
-  <a href="https://github.com/Akbari-Girma?tab=repositories"><img src="https://img.shields.io/badge/Explore_My_Work-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore my repositories" /></a>
-  <a href="https://github.com/Akbari-Girma"><img src="https://img.shields.io/badge/Get_in_Touch-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Get in touch" /></a>
+  <a href="https://github.com/Akbari-Girma?tab=repositories">
+    <img src="https://img.shields.io/badge/View%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="View repositories" />
+  </a>
+  <a href="mailto:girmaakbari02@gmail.com">
+    <img src="https://img.shields.io/badge/Email%20Me-0A66C2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Girma Akbari" />
+  </a>
 </p>
+
+## About Me
+
+I enjoy building software across different layers: Android interfaces, Python network services, Java desktop applications, and C++ data structures. My projects show how I approach real problems through iterative implementation, debugging, testing, and clear documentation.
 
 ## 🚀 Featured Projects
 
@@ -16,27 +25,28 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Akbari-Girma/RemoteMouse">RemoteMouse</a></h3>
-      Android remote touchpad and keyboard for Windows PCs.
+      A complete Android and Windows remote-control system that turns a phone into a wireless touchpad and keyboard.
       <br/><br/>
-      <b>Highlights</b>
+      <b>Implemented</b>
       <ul>
         <li>Jetpack Compose interface</li>
         <li>mDNS discovery and automatic reconnect</li>
         <li>HMAC-SHA256 pairing handshake</li>
-        <li>Python Windows input server</li>
+        <li>TCP protocol, heartbeat, and ordered command queue</li>
+        <li>Windows mouse, keyboard, tray, and autostart support</li>
       </ul>
       <code>Kotlin</code> <code>Python</code> <code>Jetpack Compose</code> <code>TCP</code>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Akbari-Girma/Supermarket-System">Supermarket System</a></h3>
-      Desktop management application for inventory, customers, employees, sales, and reports.
+      A desktop management application for a small supermarket, backed by SQLite for a portable setup.
       <br/><br/>
-      <b>Highlights</b>
+      <b>Implemented</b>
       <ul>
-        <li>Java Swing user interface</li>
-        <li>SQLite database integration</li>
-        <li>DAO-based data access</li>
-        <li>Stock and monthly sales reporting</li>
+        <li>Java Swing interface and login flow</li>
+        <li>Inventory, customer, employee, and sales management</li>
+        <li>DAO-based data access with SQLite JDBC</li>
+        <li>Stock updates and monthly sales reports</li>
       </ul>
       <code>Java</code> <code>Java Swing</code> <code>SQLite</code> <code>JDBC</code>
     </td>
@@ -44,27 +54,27 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Akbari-Girma/Number-Guessing-game">Number Guessing Game</a></h3>
-      Modern Java Swing game with difficulty modes, hints, attempt limits, and awards.
+      A modern Java Swing game where players find a random number from 1 to 1000 across three difficulty levels.
       <br/><br/>
-      <b>Highlights</b>
+      <b>Implemented</b>
       <ul>
-        <li>Interactive GUI</li>
-        <li>Multiple difficulty levels</li>
-        <li>Dynamic hint interval</li>
-        <li>Responsive game feedback</li>
+        <li>Easy, medium, and hard guess limits</li>
+        <li>Dynamic hint intervals and attempt feedback</li>
+        <li>Replay, reveal, and new-game controls</li>
+        <li>Performance-based awards and icon handling</li>
       </ul>
       <code>Java</code> <code>Java Swing</code> <code>NetBeans</code>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Akbari-Girma/StudentInformationManagementSystem-">Student Information System</a></h3>
-      Console-based C++ application exploring manual data structures and algorithms.
+      A console-based C++ application for exploring manual data structures, pointer management, searching, and sorting.
       <br/><br/>
-      <b>Highlights</b>
+      <b>Implemented</b>
       <ul>
-        <li>Linked lists, stack, queue, and BST</li>
-        <li>Manual memory management</li>
-        <li>Searching and sorting algorithms</li>
-        <li>Validated student records</li>
+        <li>Singly and doubly linked lists</li>
+        <li>Vector stack, linked queue, and binary search tree</li>
+        <li>Bubble, selection, insertion, merge, and quick sort</li>
+        <li>Input validation and unique-ID checking</li>
       </ul>
       <code>C++</code> <code>Data Structures</code> <code>Algorithms</code>
     </td>
@@ -79,9 +89,9 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
   <img src="https://img.shields.io/badge/Java%20Swing-007396?style=for-the-badge&logo=oracle&logoColor=white" alt="Java Swing" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
@@ -89,8 +99,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Akbari-Girma&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akbari-Girma&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Akbari-Girma&show_icons=true&theme=tokyonight&hide_border=true" alt="Girma's GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akbari-Girma&layout=compact&theme=tokyonight&hide_border=true" alt="Girma's top languages" />
 </p>
 
 <p align="center">
