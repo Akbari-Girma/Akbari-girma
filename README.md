@@ -17,10 +17,10 @@
 
 ## About Me
 
-I enjoy building software across different layers: Android interfaces, Python network services, Java desktop applications, and C++ data structures. My projects show how I approach real problems through iterative implementation, debugging, testing, and clear documentation.
+I enjoy building software across different layers: Android interfaces, Python network services, Java desktop applications, C++ data structures, and Rust backend features. My projects show how I approach real problems through iterative implementation, debugging, testing, and clear documentation.
 
 **Developer level:** Software Developer  
-**Project role:** Contributor
+**Project roles:** Author and team contributor
 
 ## 🚀 Featured Projects
 
@@ -85,7 +85,7 @@ I enjoy building software across different layers: Android interfaces, Python ne
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/eyuele/theimpostergame">The Imposter Game</a></h3>
-      Collaborative game project where I contributed backend features and game mechanics.
+      A social deduction party game where players give clues, vote, and uncover the hidden imposter. I contributed backend features and game mechanics.
       <br/><br/>
       <b>Role:</b> Contributor<br/>
       <b>Developer level:</b> Software Developer
@@ -100,6 +100,22 @@ I enjoy building software across different layers: Android interfaces, Python ne
       </ul>
       <b>My contribution stack:</b> <code>Rust</code> <code>Axum</code> <code>Tokio</code> <code>Serde/JSON</code> <code>rand</code> <code>SQLx</code> <code>PostgreSQL</code>
     </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/eyuele/Bank_Management_System">Bank Management System</a></h3>
+      A console-based banking simulation built as a St. Mary's University Programming Fundamentals team project, using only arrays and structured C++.
+      <br/><br/>
+      <b>Role:</b> Team member<br/>
+      <b>Team size:</b> 9 students
+      <br/><br/>
+      <b>Features</b>
+      <ul>
+        <li>Account creation with name, age, and minimum-deposit validation</li>
+        <li>Deposit, withdraw, and transfer between accounts</li>
+        <li>Account details with full transaction history</li>
+        <li>Menu-driven navigation, with no STL containers or classes</li>
+      </ul>
+      <code>C++</code> <code>Arrays</code> <code>Structured Programming</code>
+    </td>
   </tr>
 </table>
 
@@ -110,10 +126,12 @@ I enjoy building software across different layers: Android interfaces, Python ne
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android" />
   <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
   <img src="https://img.shields.io/badge/Java%20Swing-007396?style=for-the-badge&logo=oracle&logoColor=white" alt="Java Swing" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
